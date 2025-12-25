@@ -9,7 +9,14 @@ const Home = () => {
                         Hey, I'm <span>Shreya</span>!
                     </h1>
                     <p>Frontend developer | React Learner</p>
-                    <a href="#projects" className="cta-btn">View My Work</a>   
+                    <a 
+                    href="https://github.com/shindeshreya06"
+                    target="_blank"
+                    rel="noopener noreferrer" 
+                    className="cta-btn"
+                    >
+                    View My Work on Github
+                    </a>   
                 </div>
 
                 {/* image section */}

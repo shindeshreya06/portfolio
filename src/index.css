@@ -113,7 +113,8 @@ section {
 }
 
 .hero-content {
-  max-width: 1200px;
+  /* max-width: 1200px; */
+  width: 100%;
   margin: auto;
   padding: 0 10%;
   display: grid;
@@ -123,6 +124,10 @@ section {
 }
 
 /* TEXT */
+.hero-text {
+  z-index: 2;
+}
+
 .hero-text h1 {
   font-size: 3rem;
   font-weight: 500;
@@ -142,13 +147,14 @@ section {
 .hero-image {
   display: flex;
   justify-content: flex-end;
+  z-index: 1;
 }
 
 .hero-image img {
-  width: 300px;
-  height: 420px;
+  width: 280px;
+  height: 280px;
   object-fit: cover;
-  border-radius: 24px;
+  border-radius: 50%;
   background: var(--card);
 }
 
@@ -231,6 +237,11 @@ p {
 
 .project-card:hover {
   transform: translateY(-4px);
+}
+
+a {
+  position: relative;
+  z-index: 5;
 }
 
 /* =====================

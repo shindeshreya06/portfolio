@@ -7,7 +7,10 @@ const Projects = () => {
                 <h3>Portfolio Website</h3>
                 <p>A responsive portfolio website built with React and Vite.</p>
                 <a 
-                href="#">View it on Github</a>
+                href="https://github.com/shindeshreya06/portfolio"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View it on Github</a>
             </div>
         </section>
     );
